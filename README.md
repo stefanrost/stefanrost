@@ -4,7 +4,7 @@
 
 </div>
 
-# Hi, I'm Stefan Rost 👋
+# Hi, I'm Stefan 👋
 
 ### Software Development Student | DAM
 
