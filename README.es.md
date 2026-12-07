@@ -53,3 +53,7 @@ Estoy desarrollando mis conocimientos de programación mediante proyectos acadé
 - Alemán — B2
 - Inglés — B2
 - Valenciano — C1
+
+## Contacto
+
+GitHub: @stefanrost
