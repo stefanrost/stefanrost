@@ -56,4 +56,4 @@ Estoy desarrollando mis conocimientos de programación mediante proyectos acadé
 
 ## Contacto
 
-GitHub: @stefanrost
+GitHub: [@stefanrost](https://github.com/stefanrost)
