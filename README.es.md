@@ -4,11 +4,13 @@
 
 </div>
 
+```Java
 public class Saludo {
     public static void main(String[] args) {
         System.out.println("Hola, soy Stefan Rost.");
     }
 }
+```
 
 ### Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
 
