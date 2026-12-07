@@ -4,7 +4,13 @@
 
 </div>
 
-# Hi, I'm Stefan 👋
+```java
+public class Greeting {
+    public static void main(String[] args) {
+        System.out.println("Hi, I'm Stefan Rost.");
+    }
+}
+```
 
 ### Software Development Student | DAM
 
