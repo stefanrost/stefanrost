@@ -4,7 +4,7 @@
 
 </div>
 
-# ¡Hola! Soy Stefan Rost 👋
+# Hola, soy Stefan 👋
 
 ### Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
 
